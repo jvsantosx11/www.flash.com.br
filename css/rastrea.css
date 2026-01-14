@@ -1,0 +1,108 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f1f1f1;
+    font-family: arial, sans-serif;
+}
+
+.phone {
+    width: 300px;
+    height: 600px;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+}
+
+.back-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-size: 30px;
+    color: rgb(201, 29, 29);
+    cursor: pointer;
+}
+
+h2 {
+    margin-top: 40px;
+    margin-bottom: 10px;
+    color: rgb(207, 9, 9);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.mapa img {
+    width: 100%;
+    height: 200px;
+    background: url('imagem.jpeg/mapa.jpeg.jpeg') no-repeat center;
+    background-size: cover;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-top: 20px;
+}
+
+.info {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card {
+    background: #f7f7f7;
+    padding: 10px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.20);
+}                            
+
+.card span {
+    font-weight: bold;
+    color: rgb(194, 7, 7);
+}
+
+/* Barra inferior */
+.bottom-bar {
+  width: 90%;
+  background: #b40000;
+  border-radius: 40px;
+  padding: 10px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 8px;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.bottom-bar button {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.bottom-bar .divider {
+  width: 1px;
+  height: 10px;
+  background: white;
+  opacity: 0.6;
+}
+
+.bottom-bar .home {
+  background: white;
+  color: #b40000;
+  padding: 8px 14px;
+  border-radius: 25px;
+  font-size: 22px;
+}

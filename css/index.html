@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Flash - Aplicativo de Entregas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .nav-link {
+      transition: transform 0.2s ease, background-color 0.3s ease;
+    }
+    .nav-link:hover {
+      transform: scale(1.05);
+      background-color: rgba(0, 0, 0, 0.05);
+    }
+    .nav-link:active {
+      transform: scale(0.95);
+    }
+    .fade-in {
+      animation: fadeIn 0.6s ease forwards;
+    }
+    
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      font-size: 20px;
+      color: #d60000;
+    }
+    .logo-img {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      object-fit: cover;
+    }
+    .card {
+      background-color: #eee7e7;
+      padding: 25px;
+      margin: 30px auto;
+      max-width: 800px;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 0px 15px rgba(0, 0, 0, 0.08);
+    }
+   .menu {
+  list-style: none;
+  display: flex;              /* Coloca os itens lado a lado */
+  gap: 20px;                  /* Espaço entre os itens */
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.menu li a {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background-color: rgba(116, 46, 46, 0.15);
+  text-decoration: none;
+  color: #000;
+  transition: 0.3s;
+}
+
+.menu li a:hover {
+  background-color: #d60000;
+  color: rgb(248, 247, 247);
+}
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom, #ffffff, #fcfbfb);
+  position: relative;
+  min-height: 100vh;
+}
+.bolha {
+  overflow: hidden;
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(184, 27, 27, 0.3);
+  animation: subir 15s infinite ease-in;
+  opacity: 0.5;
+}
+.bolhas-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1; /* Coloca as bolhas atrás do conteúdo */
+  pointer-events: none; /* Impede que as bolhas capturem eventos de mouse */
+  overflow: hidden;
+}
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+.menu button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #eee;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.menu button:hover {
+  background-color: #ddd;
+}
+@media (max-width: 768px) {
+  .menu {
+    flex-direction: column;
+    align-items: center;
+  }
+  .menu button {
+    width: 80%;
+    font-size: 18px;
+  }
+}
+@media (max-width: 480px) {
+  .menu button {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+@keyframes subir {
+  0% {
+    transform: translateY(100vh) scale(0.5);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(-10vh) scale(1);
+    opacity: 1;
+  }
+}
+  </style>
+</head>
+<body class="bg-white text-gray-900 font-sans">
+
+  <!-- Cabeçalho -->
+  <header class="bg-gray-100 shadow fixed w-full top-0 z-50">
+    <div class="max-w-6xl mx-auto flex items-center justify-between px-4 py-4">
+      <div class="logo flex items-center space-x-3">
+      <img src="imagem.jpeg/logo.jpeg.jpeg" alt="Logo do Flash" class="w-10 h-10 rounded-full logo-img" />
+      <span class="logo-text text-red-600 text-2xl font-bold">Flash App</span>
+    </div>
+
+      <!-- Botão mobile -->
+      <div class="md:hidden">
+        <button id="menuBtn" class="focus:outline-none">
+          <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" stroke-width="2"
+            viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round"
+              d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Navegação -->
+      <nav>
+        <ul class="menu">
+          <li><a href="contatos.html" class="bg-red-100 px-3 py-1 rounded">Contatos</a></li>
+          <li><a href="#download">Baixar App</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    
+   
+  </header>
+
+  <!-- Conteúdo -->
+  <main class="pt-28 px-4 max-w-5xl mx-auto space-y-16 fade-in">
+
+    <!-- Título -->
+    <section class="text-center">
+      <h1 class="text-4xl font-bold text-red-600 mb-4">Conheça nosso aplicativo: Flash</h1>
+      <img src="imagem.jpeg/logo.jpeg.jpeg" alt="Logo do Flash" class="mx-auto mt-4 w-32 h-auto" />
+    </section>
+
+    <!-- O que é o Flash -->
+    <div class="card">
+    <section id="o que é">
+      <h2 class="text-3xl font-bold mb-4">O que é o Flash?</h2>
+      <p class="text-lg text-gray-700 leading-relaxed">
+        O Flash é um aplicativo desenvolvido para facilitar a gestão e o rastreamento de mercadorias e entregas, atendendo tanto empresas quanto pessoas físicas. Ele permite acompanhar em tempo real a localização de caminhões e pedidos, automatizar o controle de estoque e visualizar rotas com previsão de chegada, tudo isso por meio de uma plataforma acessível em celular, tablet ou computador. <br><br>
+        Além do rastreamento ao vivo, o Flash oferece recursos como notificações de movimentações, histórico completo de atividades, controle de acesso por tipo de usuário e um painel organizado com status dos pedidos. Tudo é apresentado de forma simples, intuitiva e eficiente, garantindo mais organização, agilidade e segurança nas operações logísticas. <br><br>
+        Com o Flash, o usuário tem mais controle na palma da mão — seja para gerenciar entregas de uma empresa ou acompanhar pedidos pessoais.
+      </p>
+    </section>
+   </div>
+
+    <!-- Imagem tela inicial -->
+    <section class="text-center">
+      <img src="imagem.jpeg/tela inicial.jpeg.jpeg" alt="Tela Inicial do Flash" class="mx-auto rounded-xl shadow-lg max-w-md" />
+    </section>
+
+    <!-- Como funciona -->
+    <div class="card">
+    <section id="como-funciona">
+      <h2 class="text-3xl font-bold mb-4">Como funciona o Flash?</h2>
+      <p class="text-lg text-gray-700 leading-relaxed">
+        O Flash funciona como uma central inteligente para rastrear pedidos e monitorar entregas com mais controle e precisão. Assim que o veículo sai para entrega, o aplicativo começa a acompanhar sua localização em tempo real pelo mapa, exibindo também o trajeto, paradas e o tempo estimado de chegada. <br><br>
+        O sistema envia notificações automáticas sempre que há movimentações importantes, como saída do produto, entrega confirmada ou alteração de rota. O status de cada pedido — se está pendente, em rota ou entregue — é atualizado em tempo real na tela. <br><br>
+        Além disso, todas as atividades ficam registradas no histórico, permitindo consultas a qualquer momento. E tudo isso pode ser acessado de forma simples, por celular, tablet ou computador, com uma interface clara e intuitiva.
+      </p>
+    </section>
+    </div>
+
+    <!-- Funcionalidades -->
+    <div class="card">
+    <section id="funcionalidades">
+      <h2 class="text-3xl font-bold text-red-600 mb-4">Funcionalidades do Flash</h2>
+      <ul class="list-disc list-inside text-lg text-gray-700 space-y-2">
+        <li>Rastreamento em tempo real no mapa</li>
+        <li>Notificações automáticas de entregas e movimentações</li>
+        <li>Visualização de rotas e tempo estimado de chegada</li>
+        <li>Histórico completo de atividades e entregas</li>
+        <li>Acesso multiplataforma (celular, tablet e computador)</li>
+        <li>Status do pedido visível em tempo real (pendente, em rota, entregue)</li>
+      </ul>
+    </section>
+    </div>
+
+    <!-- Download -->
+    <section id="download" class="text-center py-12">
+      <h2 class="text-2xl font-bold mb-4">Pronto para começar?</h2>
+      <a href="#" class="bg-red-500 hover:bg-red-600 text-white font-semibold px-6 py-3 rounded-full transition duration-300 inline-block">
+        Baixe o App Agora
+      </a>
+    </section>
+  </main>
+
+  <!-- Script para menu mobile -->
+  <script>
+    const btn = document.getElementById('menuBtn');
+    const menu = document.getElementById('mobileMenu');
+    const navMenu = document.getElementById('navMenu');
+
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

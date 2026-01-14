@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tela de Aplicativo</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #e9e9e9; /* Fundo fora do celular */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .phone {
+      width: 360px;
+      height: 640px;
+      background: #fff;
+      border-radius: 30px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .content {
+      flex: 1;
+      overflow-y: auto;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      padding: 15px;
+      font-weight: bold;
+      font-size: 1.3rem;
+    }
+
+    .header i {
+      font-size: 2rem;
+      margin-right: 10px;
+      color: #b30000;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .header i:hover {
+      transform: scale(1.2);
+      color: #ff0000;
+      cursor: pointer;
+    }
+
+    .flash-vip {
+      display: flex;
+      justify-content: space-around;
+      background: #fff;
+      margin: 15px;
+      border-radius: 15px;
+      padding: 15px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .flash-vip div {
+      text-align: center;
+      color: #b30000;
+      font-size: 0.9rem;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .flash-vip div:hover {
+      transform: scale(1.1);
+      color: #ff0000;
+      cursor: pointer;
+    }
+
+    .flash-vip i {
+      font-size: 1.5rem;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .section-title {
+      font-weight: bold;
+      font-size: 1.1rem;
+      color: #b30000;
+      margin: 10px 15px;
+      border-bottom: 2px solid #b30000;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .pedidos {
+      display: flex;
+      justify-content: space-around;
+      padding: 50px 0;
+    }
+
+    .pedidos div {
+      text-align: center;
+      color: #b30000;
+      font-size: 0.9rem;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .pedidos div:hover {
+      transform: scale(1.1);
+      color: #ff0000;
+      cursor: pointer;
+    }
+
+    .pedidos i {
+      font-size: 1.5rem;
+      margin-bottom: 5px;
+      display: block;
+    }
+
+    .menu-middle {
+      background: #b30000;
+      color: #fff;
+      display: flex;
+      justify-content: space-around;
+      padding: 40px 0;
+    }
+
+    .menu-middle div {
+      text-align: center;
+      font-size: 0.9rem;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .menu-middle div:hover {
+      transform: scale(1.1);
+      color: #ffcccc;
+      cursor: pointer;
+    }
+
+    .menu-middle i {
+      font-size: 1.5rem;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .bottom-bar {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      display: flex;
+      justify-content: space-around;
+      background: #b30000;
+      border-top: 1px solid #ccc;
+      padding: 10px 0;
+      box-shadow: 0 -2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .bottom-bar i {
+      font-size: 1.8rem;
+      color: #f8f3f3;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .bottom-bar i:hover {
+      color: #ec0404;
+      transform: scale(1.2);
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<div class="phone">
+  <div class="content">
+    <!-- Header -->
+    <div class="header">
+      <i class="fas fa-user-circle"></i> Jvsantos
+    </div>
+
+    <!-- Flash VIP -->
+    <div class="flash-vip">
+      <div>
+        <i class="fas fa-tags"></i>
+        <strong>FLASH VIP</strong><br>
+        R$200,00<br>cupons
+      </div>
+      <div>
+        <i class="fas fa-headset"></i>
+        Central de ajuda
+      </div>
+    </div>
+
+    <!-- Meus pedidos -->
+    <div class="section-title">Meus pedidos</div>
+    <div class="pedidos">
+      <div><i class="fas fa-box"></i> Aguardando</div>
+      <div><i class="fas fa-truck"></i> enviados</div>
+      <div><i class="fas fa-undo"></i> Devoluções</div>
+    </div>
+
+    <!-- Histórico, Curtidas, Cupons -->
+    <div class="menu-middle">
+      <div><i class="fas fa-history"></i> Histórico</div>
+      <div><i class="fas fa-heart"></i> Curtidas</div>
+      <div><i class="fas fa-ticket-alt"></i> Cupons</div>
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div class="bottom-bar">
+    <i class="fas fa-bell" onclick="window.location.href='telanotificaçao.html'"></i>
+    <i class="fas fa-home" onclick="window.location.href='rastreamento.html'"></i>
+    <i class="fas fa-comment-dots" onclick="window.location.href='menssagem.html'"></i>
+    <i class="fas fa-user" onclick="window.location.href='telanotificaçao.html'"></i>
+  </div>
+</div>
+
+</body>
+</html>

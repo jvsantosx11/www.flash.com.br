@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mensagens</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #ddd;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    /* Moldura do celular */
+    .phone {
+      width: 380px;
+      height: 650px;
+      background: #fff;
+      border-radius: 35px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      animation: slideUp 0.8s ease;
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(100%); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    /* Cabeçalho */
+    .header {
+      display: flex;
+      align-items: center;
+      padding: 11px;
+      background: #f2f2f2;
+      border-bottom: 1px solid #ddd;
+      border-radius: 20px 20px 0 0;
+    }
+
+    .header img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      margin-right: 10px;
+      background: #e63946;
+      padding: 5px;
+    }
+
+    .header h1 {
+      font-size: 20px;
+      margin: 0;
+      color: #333;
+    }
+
+    /* Barra de busca */
+    .search-bar {
+      display: flex;
+      align-items: center;
+      padding: 10px;
+      border-radius: ;
+    }
+
+    .search-bar input {
+      flex: 1;
+      padding: 10px 15px;
+      border-radius: 25px;
+      border: 1px solid #ccc;
+      outline: none;
+    }
+
+    /* Área das mensagens */
+    .messages {
+      flex: 1;
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      overflow-y: auto;
+    }
+
+    .msg {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      max-width: 70%;
+      animation: fadeIn 0.5s ease;
+    }
+
+    .msg-left {
+      flex-direction: row;
+    }
+
+    .msg-right {
+      flex-direction: row-reverse;
+      align-self: flex-end;
+    }
+
+    .msg i {
+      font-size: 22px;
+      color: #201e1f;
+    }
+
+    .msg span {
+      background: #f4f4f4;
+      padding: 10px 15px;
+      border-radius: 15px;
+    }
+
+    .msg-right span {
+      background: #e63946;
+      color: white;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Barra inferior */
+    .bottom-bar {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      background: #a10909;
+      padding: 15px 0;
+      border-radius: 20px 20px 0 0;
+      animation: fadeIn 1s ease;
+    }
+
+    .bottom-bar a {
+      color: white;
+      font-size: 22px;
+      transition: transform 0.2s ease, color 0.2s ease;
+    }
+
+    .bottom-bar a:hover {
+      transform: scale(1.2);
+      color: #0e0d0c;
+    }
+  </style>
+</head>
+<body>
+  <div class="phone">
+    <!-- Cabeçalho -->
+    <div class="header">
+      <img src="imagem.jpeg/logo.jpeg.jpeg" alt="Logo">
+      <h1>Mensagens</h1>
+    </div>
+
+    <!-- Barra de busca -->
+    <div class="search-bar">
+      <input type="text" placeholder="Buscar...">
+    </div>
+
+    <!-- Mensagens -->
+    <div class="messages">
+      <div class="msg msg-left">
+        <i class="fas fa-user"></i>
+        <span>Oi, tudo bem?, gostaria de contatar a seguradora.</span>
+      </div>
+      <div class="msg msg-right">
+        <i class="fas fa-user"></i>
+        <span>Oii, claro vou informar a central.</span>
+      </div>
+    </div>
+
+    <!-- Barra inferior -->
+    <div class="bottom-bar">
+      <a href="chat.html"><i class="fas fa-comment"></i></a>
+      <a href="favoritos.html"><i class="fas fa-heart"></i></a>
+      <a href="index.html"><i class="fas fa-home"></i></a>
+      <a href="perfil.html"><i class="fas fa-bell"></i></a>
+      <a href="perfil.html"><i class="fas fa-user"></i></a>
+    </div>
+  </div>
+</body>
+</html>

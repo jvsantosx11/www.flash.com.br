@@ -1,0 +1,35 @@
+[22:24, 1/6/2026] Marcio: <!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Flash - Criar Conta</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="phone">
+    <img src="logo.png" class="logo">
+
+    <div class="card">
+      <h3>CRIE SUA CONTA</h3>
+
+      <input type="email" placeholder="Digite seu e-mail">
+
+      <p class="divider">escolha seu tipo de conta</p>
+
+      <button class="btn light">Empresarial</button>
+      <button class="btn light">Pessoal</button>
+
+      <label class="remember">
+        <input type="checkbox"> Lembre de mim
+      </label>
+
+      <button class="btn primary">Continuar</button>
+
+      <small>A um passo para o futuro!</small>
+    </div>
+  </div>
+
+</body>
+</html>
+[22:24, 1/6/2026] Marcio: <!DOCTYPE html
